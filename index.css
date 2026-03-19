@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 5px solid brown;
+flex-wrap: wrap;
+text-decoration: none;
+}
+nav h1{
+    color:brown;
+    font-size: 40px;
+}
+.onglets a{
+    text-decoration: none;
+    margin-right: 20px;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+    margin-top: 3px;
+    
+}
+header{
+    background-image: url(photo1.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    border-bottom: 5px solid brown;
+}
+header h1{
+    font-size: 40px;
+    color: blue;
+}
+header h4{
+    margin-top: 1px;
+    text-align: center;
+    border-bottom: 2px solid white;
+}
+header button{
+    padding:10 px 20px;
+    background-color: white;
+    color: black;
+    border-radius:5%;
+    font-size: 30px;
+    outline: none;
+    cursor: pointer;
+}
+.content{
+    display: flex;
+    background-color: black;
+    color: white;
+}
+.card{
+    margin: auto;
+    text-align: center;
+}
+.card img{
+    border-radius: 20px;
+    transition:0.3s;
+}
+.card img:hover{
+   transform: scale(1.1);
+}
+footer{
+    margin: 30px;
+    border-top: 5px solid brown;
+    background-color: black;
+    color: white;
+    display: flex;
+    text-align: center;
+}
+footer.services.service p{
+    max-width: 300px;
+}
+
+h5{
+    border-bottom: 2px solid white;
+    width: 50px;
+}
+
+@media screen and (max-width: 992px){
+    nav{
+        margin-left: 0px;
+        flex-direction: column;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}
